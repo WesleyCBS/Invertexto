@@ -10,4 +10,12 @@ export const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full',
   },
+  {
+    path: 'cep',
+    loadComponent: () => import('./view/cep/cep.page').then( m => m.CepPage)
+  },
+  {
+    path: 'pessoa',
+    loadComponent: () => import('./view/pessoa/pessoa.page').then( m => m.PessoaPage)
+  },
 ];

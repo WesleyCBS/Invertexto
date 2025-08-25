@@ -1,20 +1,19 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      <img src="https://cdn.invertexto.com/img/invertexto.png" alt="Logo invertexto" class="logo-invertexto">
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
-
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <ion-button expand="block" (click)="goToPessoaPage()">
+    Gerador de pessoa
+    <ion-icon name="people" slot="end"></ion-icon>
+  </ion-button>
+  
+  <ion-button expand="block" (click)="goToCepPage()">
+    Buscador com Cep
+    <ion-icon name="pin" slot="end"></ion-icon>
+  </ion-button>
 </ion-content>

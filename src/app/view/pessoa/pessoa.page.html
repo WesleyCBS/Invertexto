@@ -1,0 +1,34 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <img src="https://cdn.invertexto.com/img/invertexto.png" 
+      alt="Logo invertexto" class="logo-invertexto">
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content [fullscreen]="true">
+  <ion-button fill="clear" (click)="goToHome()" class="back-button">
+    <ion-icon slot="start" name="arrow-back"></ion-icon>
+  </ion-button>
+  <ion-list>
+    @if(errorMessage){
+    <ion-item lines="none">
+      <ion-label color="danger">{{errorMessage}}</ion-label>
+    </ion-item>
+  }
+  @if(pessoa){
+     <ion-item lines="none">
+      <ion-label>
+      <h2>Dados Pessoa</h2>
+      <p><strong>Nome:</strong> {{pessoa.name}}</p>
+      <p><strong>Nome:</strong> {{pessoa.cpf}}</p>
+     </ion-label>
+    </ion-item>
+  }
+  </ion-list>
+  <ion-button expand="block" (click)="getPessoa()" class="generate">
+    Gerar Nova Pessoa
+  </ion-button>
+</ion-content>
