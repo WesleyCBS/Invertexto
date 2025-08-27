@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonButton, IonIcon, IonList, IonItem, IonLabel } from '@ionic/angular/standalone';
+import {IonicModule } from '@ionic/angular';
 import { addIcons } from 'ionicons';
 import { people, pin } from 'ionicons/icons';
 
@@ -9,7 +9,7 @@ import { people, pin } from 'ionicons/icons';
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
   standalone: true,
-  imports: [IonIcon, IonButton, IonHeader, IonToolbar, IonTitle, IonContent, IonList, IonItem, IonLabel],
+  imports: [IonicModule],
 })
 export class HomePage {
   constructor(private router: Router) {
@@ -21,6 +21,6 @@ export class HomePage {
   }
   
   goToCepPage() {
-    this.router.navigate(['cep']);
+    this.router.navigate(['/cep']);
   }
 }

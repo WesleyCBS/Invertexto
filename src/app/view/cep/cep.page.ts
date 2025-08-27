@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular/standalone';
+import { IonicModule } from '@ionic/angular';
 import { arrowBack } from 'ionicons/icons';
 import { addIcons } from 'ionicons';
 import { Router } from '@angular/router';
@@ -16,12 +16,12 @@ addIcons({
   templateUrl: './cep.page.html',
   styleUrls: ['./cep.page.scss'],
   standalone: true,
-  imports: [IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule]
+  imports: [IonicModule, CommonModule, FormsModule]
 })
 export class CepPage implements OnInit {
   cep: string = '';
   dadosCep : any = null;
-  erroMessage: string = '';
+  errorMessage: string = '';
 
   constructor(private invertextoService: Invertexto,
     private router: Router) { }
@@ -35,17 +35,17 @@ export class CepPage implements OnInit {
         (response) => {
           console.log(response);
           this.dadosCep = response;
-          this.erroMessage = '';
+          this.errorMessage = '';
         },
         (error) => {
           console.error('Erro na requisição: ', error);
           this.dadosCep = null;
-          this.erroMessage = 'Erro ao buscar dados pelo CEP. Verificar o número e tente novamente';
+          this.errorMessage = 'Erro ao buscar dados pelo CEP. Verificar o número e tente novamente';
         }
       );
     }
     else{
-      this.erroMessage = 'Por favor, insira um CEP válido';
+      this.errorMessage = 'Por favor, insira um CEP válido';
     }
   }
 
