@@ -18,4 +18,8 @@ export const routes: Routes = [
     path: 'pessoa',
     loadComponent: () => import('./view/pessoa/pessoa.page').then( m => m.PessoaPage)
   },
+  {
+    path: 'conversor-de-moeda',
+    loadComponent: () => import('./conversor-de-moeda/conversor-de-moeda.page').then( m => m.ConversorDeMoedaPage)
+  },
 ];

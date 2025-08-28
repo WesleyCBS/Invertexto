@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import {IonicModule } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { people, pin } from 'ionicons/icons';
+import { people, pin, cash } from 'ionicons/icons';
 
 @Component({
   selector: 'app-home',
@@ -13,7 +13,7 @@ import { people, pin } from 'ionicons/icons';
 })
 export class HomePage {
   constructor(private router: Router) {
-    addIcons({ people, pin });
+    addIcons({ people, pin, cash });
   }
   
   goToPessoaPage() {
@@ -23,4 +23,9 @@ export class HomePage {
   goToCepPage() {
     this.router.navigate(['/cep']);
   }
+
+  goToConversorDeMoeda() {
+    this.router.navigate(['/conversor-de-moeda']);
+  }
 }
+

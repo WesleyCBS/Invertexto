@@ -12,7 +12,7 @@
   <ion-button fill="clear" (click)="goToHome()" style="margin-top: 20px">
   <ion-icon slot="start" name="arrow-back"></ion-icon>
   </ion-button>
-  <!-- Campo para inserir o CEP -->
+ 
   <ion-item>
   <ion-label position="floating" class="input-label">Digite o CEP</ion-label>
   <ion-input
@@ -22,7 +22,7 @@
   class="input-cep"
   ></ion-input>
   </ion-item>
-  <!-- Botão para acionar a busca -->
+
   <ion-button expand="block" (click)="buscarCep()" class="button-buscar">
   Buscar
   </ion-button>
@@ -37,8 +37,7 @@
   <h2 class="cep-title">Informações do CEP:</h2>
   <p class="cep-detail"><strong>CEP: </strong>{{dadosCep.cep}}</p>
   <p class="cep-detail"><strong>Rua: </strong>{{dadosCep.street}}</p>
-  <p class="cep-detail"><strong>Bairro:
- </strong>{{dadosCep.neighborhood}}</p>
+  <p class="cep-detail"><strong>Bairro:</strong>{{dadosCep.neighborhood}}</p>
   <p class="cep-detail"><strong>Cidade: </strong>{{dadosCep.city}}</p>
   <p class="cep-detail"><strong>Estado:
  </strong>{{dadosCep.state}}</p>

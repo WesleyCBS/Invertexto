@@ -1,0 +1,33 @@
+ion-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  
+  ion-button {
+    margin-top: 20px;
+  }
+
+  .button-converter {
+    margin-top: 20px;
+  }
+  
+  .resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+  }
+  
+  .error-message {
+    margin-top: 20px;
+    color: red;
+  }
+
+  .voltar-button {
+    margin-bottom: 20px;
+  }
+  
+  
+  
+  
+  

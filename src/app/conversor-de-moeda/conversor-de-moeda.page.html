@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Conversor de Moeda</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-button fill="clear" (click)="goToHome()" class="voltar-button">
+    <ion-icon slot="start" name="arrow-back"></ion-icon>
+    Voltar
+  </ion-button>
+
+  <ion-item>
+    <ion-label>Converter</ion-label>
+    <ion-select [(ngModel)]="conversion" interface="popover">
+      <ion-select-option value="BRL_USD">BRL - Real Brasileiro</ion-select-option>
+      <ion-select-option value="USD_BRL">USD - Dólar Americano</ion-select-option>
+    </ion-select>
+  </ion-item>
+
+  <ion-button expand="block" (click)="converterMoeda()" class="button-converter">
+    Converter
+  </ion-button>
+  
+  <ion-item *ngIf="resultado">
+    <ion-label>
+      <p><strong>Preço:</strong> {{ resultado.price }}</p>
+      <p><strong>Timestamp:</strong> {{ resultado.timestamp }}</p>
+    </ion-label>
+  </ion-item>
+  
+  <ion-text *ngIf="errorMessage" color="danger">
+    {{ errorMessage }}
+  </ion-text>
+  
+  
+</ion-content>
+
+
+
+
+
+
+
+
+
+
+
+
+

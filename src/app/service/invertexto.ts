@@ -27,8 +27,18 @@ export class Invertexto {
         console.error('Erro na requisição', error);
         return throwError(()=> new Error('Erro ao buscar os dados'));
       })
-    );
+    )
     }
+
+    converterMoeda(conversion: string): Observable<any>{
+      const url = `https://api.invertexto.com/v1/currency/${conversion}?token=21428|u11pKb1RIgxDZIJYIGeTf2GrO2x79Duw`;
+      return this.http.get<any>(url).pipe(
+        catchError((error)=>{
+          console.error('Erro na requisição', error);
+          return throwError(()=> new Error('Erro ao buscar os dados'));
+        })
+      );
+      }
   
 }
 
